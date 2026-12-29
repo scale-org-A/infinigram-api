@@ -1,0 +1,11 @@
+{
+    "appName": "infinigram-api",
+    "contact": "reviz",
+    "team": "reviz",
+    "replicas": {
+        "prod": 4
+    },
+    "attributionWorkerReplicas": {
+        "prod": 2
+    }
+}

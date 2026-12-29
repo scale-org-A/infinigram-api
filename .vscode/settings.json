@@ -1,0 +1,31 @@
+{
+    "cSpell.words": [
+        "apiflask",
+        "disp",
+        "dolma",
+        "fastapi",
+        "infini",
+        "Infinigram",
+        "jsonlogger",
+        "maxnum",
+        "olmo",
+        "olmoe",
+        "pileval",
+        "pydantic",
+        "pythonjsonlogger"
+    ],
+    "mypy-type-checker.args": [
+        "--config-file=./pyproject.toml"
+    ],
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "infini-gram",
+            "database": "infini-gram",
+            "username": "infini-gram"
+        }
+    ]
+}
